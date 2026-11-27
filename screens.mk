@@ -1,0 +1,9 @@
+PRODUCT_SOONG_NAMESPACES += vendor/onyx/screens
+
+PRODUCT_PACKAGES += \
+    onyx_screens_bootanimation \
+    onyx_screens_poweroff \
+    onyx_screens_sleep
+
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.product.bootanim.file=bootanimation-onyx.zip

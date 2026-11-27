@@ -1,0 +1,23 @@
+soong_namespace {
+}
+
+prebuilt_firmware {
+    name: "onyx_screens_sleep",
+    src: "prebuilt/eink_sleep.gray",
+    filename_from_src: true,
+    vendor: true,
+}
+
+prebuilt_firmware {
+    name: "onyx_screens_poweroff",
+    src: "prebuilt/eink_poweroff.gray",
+    filename_from_src: true,
+    vendor: true,
+}
+
+prebuilt_media {
+    name: "onyx_screens_bootanimation",
+    src: "prebuilt/bootanimation-onyx.zip",
+    filename_from_src: true,
+    product_specific: true,
+}
