@@ -10,3 +10,4 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.product.bootanim.file=bootanimation-onyx.zip
 
 WITH_LINEAGE_CHARGER := false
+$(call soong_config_set_bool,lineage_charger,vendor,false)
