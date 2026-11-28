@@ -1,5 +1,5 @@
 {
-  description = "Sleep, power-off and boot animation images for the Boox Go 7";
+  description = "Sleep, power-off, charging and boot animation images for the Boox Go 7";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
 
   outputs =
@@ -19,7 +19,7 @@
               { nativeBuildInputs = [ (pkgs.python3.withPackages (ps: [ ps.pillow ])) ]; }
               ''
                 mkdir $out
-                python3 ${./build.py} ${./src} $out
+                python3 ${./build.py} ${./src} $out ${pkgs.dejavu_fonts}/share/fonts/truetype/DejaVuSansMono.ttf
               '';
         }
       );

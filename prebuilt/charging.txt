@@ -1,0 +1,4 @@
+animation: 6000 1 charger/charging
+fail: charger/charging
+percent_display: c 880 0 0 0 255 charger/charging_font
+frame: 30000 0 100

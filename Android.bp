@@ -15,6 +15,34 @@ prebuilt_firmware {
     vendor: true,
 }
 
+prebuilt_etc {
+    name: "onyx_screens_charging",
+    src: "prebuilt/charging.txt",
+    filename: "animation.txt",
+    relative_install_path: "res/values/charger",
+    vendor: true,
+    required: [
+        "onyx_screens_charging_font",
+        "onyx_screens_charging_image",
+    ],
+}
+
+prebuilt_etc {
+    name: "onyx_screens_charging_image",
+    src: "prebuilt/charging.png",
+    filename_from_src: true,
+    relative_install_path: "res/images/charger",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "onyx_screens_charging_font",
+    src: "prebuilt/charging_font.png",
+    filename_from_src: true,
+    relative_install_path: "res/images/charger",
+    vendor: true,
+}
+
 prebuilt_media {
     name: "onyx_screens_bootanimation",
     src: "prebuilt/bootanimation-onyx.zip",
