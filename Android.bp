@@ -42,10 +42,3 @@ prebuilt_etc {
     relative_install_path: "res/images/charger",
     vendor: true,
 }
-
-prebuilt_media {
-    name: "onyx_screens_bootanimation",
-    src: "prebuilt/bootanimation-onyx.zip",
-    filename_from_src: true,
-    product_specific: true,
-}
