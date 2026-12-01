@@ -15,6 +15,14 @@ prebuilt_firmware {
     vendor: true,
 }
 
+prebuilt_media {
+    name: "onyx_screens_wallpaper",
+    src: "src/wallpaper.png",
+    filename: "onyx_default_wallpaper.png",
+    relative_install_path: "wallpaper",
+    product_specific: true,
+}
+
 prebuilt_etc {
     name: "onyx_screens_charging",
     src: "prebuilt/charging.txt",
